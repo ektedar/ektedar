@@ -1,7 +1,6 @@
 ### Hi, I'm Ektedar
 
-Welcome to my GitHub
-
+Welcome to my GitHub, I am currently a AI Platform Engineer and Technical Lead with a focus on AI agents, platforms, LLMs, and AWS. I have a personal site coming soon. 
 
 ### Connect with me:
 
