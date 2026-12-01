@@ -1,6 +1,6 @@
 ### Hi, I'm Ektedar
 
-Welcome to my GitHub, I am currently a Software Engineer 2 and Technical Lead with a focus on AI agents, platforms, LLMs, and AWS. I have a personal site coming soon..
+Welcome to my GitHub, I am currently a Software Engineer 2 and Technical Lead with a focus on AI agents, platforms, LLMs, and AWS. Visit my Portfolio [here](https://ektedar.pages.dev/#skills). 
 
 ### Connect with me:
 
